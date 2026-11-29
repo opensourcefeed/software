@@ -130,6 +130,7 @@ category_order:
   - 3d-modeling
   - cad
   - screen-recording
+  - ai-agent
 
 # Category display names (used in software/index.html)
 category_names:
@@ -162,6 +163,7 @@ category_names:
   file-compression: "File Compression"
   ai-assistant: "AI Assistants"
   screen-recording: "Screen Recording & Streaming"
+  ai-agent: "AI Agent Platforms"
 
 # Category -> schema.org applicationCategory (used in json-ld-software.html).
 # Values must come from Google's supported list for software apps; a category
@@ -196,6 +198,7 @@ category_schema:
   file-compression: UtilitiesApplication
   ai-assistant: UtilitiesApplication
   screen-recording: MultimediaApplication
+  ai-agent: UtilitiesApplication
 
 # License identifier -> canonical license text URL (used in json-ld-software.html
 # and the software page's "Is X open source?" answer). Keep `license` values in
