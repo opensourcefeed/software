@@ -161,7 +161,7 @@ category_names:
   virtualization: "Virtualization"
   remote-desktop: "Remote Desktop"
   file-compression: "File Compression"
-  ai-assistant: "AI Assistants"
+  ai-assistant: "Local AI Assistants"
   screen-recording: "Screen Recording & Streaming"
   ai-agent: "AI Agent Platforms"
 
