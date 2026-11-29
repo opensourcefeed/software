@@ -16,6 +16,7 @@ logo: /assets/images/software/strawberry.png
 alternative_to:
   - spotify
   - apple-music
+  - winamp
 description: "Strawberry is a free, open source music player and library organizer forked from Clementine, built for large local collections, with optional Tidal and Qobuz."
 last_modified_at: 2026-08-06
 faq:
