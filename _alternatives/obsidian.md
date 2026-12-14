@@ -6,10 +6,10 @@ slug: obsidian
 proprietary_slug: obsidian
 alternatives:
   - slug: logseq
-    best_for: "Linked, local-first Markdown notes in an outliner"
-    gains: "Backlinks, a graph view, and daily journals in a fully open source app that keeps notes as local Markdown or Org files."
-    trade_offs: "Everything is an outline of blocks, which suits some people less than Obsidian's free-form pages."
-    migration: "Point Logseq at a copy of your vault folder; long-form notes may need restructuring into outlines."
+    best_for: "Linked, local-first notes in an outliner"
+    gains: "Backlinks, a graph view, and daily journals in a fully open source app; since version 2.0 notes live in a local database, with typed properties and tags."
+    trade_offs: "Everything is an outline of blocks, and Logseq 2.0 no longer edits Markdown files directly; the file-based version continues separately as Logseq OG."
+    migration: "Import a copy of your vault into a Logseq database graph, or open it in Logseq OG to keep working on files; long-form notes may need restructuring into outlines."
   - slug: joplin
     best_for: "Simple, encrypted notes with flexible sync"
     gains: "End-to-end encrypted sync through Nextcloud, WebDAV, Dropbox, OneDrive, or Joplin Cloud, with apps for desktop and mobile."
@@ -36,25 +36,25 @@ alternatives:
     trade_offs: "The apps are source-available rather than open source, and notes are objects in Anytype's storage, not Markdown files."
     migration: "Use Anytype's Markdown import for your vault, then convert notes into object types as needed."
 description: "Open source Obsidian alternatives for local-first, linked notes: Logseq, Joplin, SiYuan, Trilium Notes, and Zettlr, compared on storage, sync, and linking."
-verdict: "[Logseq](/software/logseq/) is the closest open source alternative to Obsidian: linked notes stored as local Markdown files. Choose [Zettlr](/software/zettlr/) to keep working on your plain Markdown folder, [SiYuan](/software/siyuan/) for block references and databases, [Trilium Notes](/software/trilium/) for large hierarchical knowledge bases, or [Joplin](/software/joplin/) for simple, encrypted notes."
+verdict: "[Logseq](/software/logseq/) is the closest open source alternative to Obsidian: linked notes with backlinks and a graph, stored locally. Choose [Zettlr](/software/zettlr/) to keep working on your plain Markdown folder, [SiYuan](/software/siyuan/) for block references and databases, [Trilium Notes](/software/trilium/) for large hierarchical knowledge bases, or [Joplin](/software/joplin/) for simple, encrypted notes."
 last_modified_at: 2026-12-14
 faq:
   - question: "Is Obsidian open source?"
     answer: "No. Obsidian stores your notes as plain Markdown files, but the app itself is closed source, and its Sync and Publish services are paid add-ons."
   - question: "What is the best open source Obsidian alternative?"
-    answer: "[Logseq](/software/logseq/): linked notes stored as local Markdown files, fully open source. Choose [Zettlr](/software/zettlr/) if you want a page-based editor that opens your existing vault folder directly."
+    answer: "[Logseq](/software/logseq/): linked notes with backlinks and a graph view, stored locally and fully open source. Choose [Zettlr](/software/zettlr/) if you want a page-based editor that opens your existing vault folder directly."
   - question: "Which Obsidian alternative works with my existing vault?"
-    answer: "[Zettlr](/software/zettlr/) and [Logseq](/software/logseq/) both work on a folder of Markdown files, so you can open a copy of your vault. SiYuan, Trilium, Joplin, and Anytype import Markdown into their own storage."
+    answer: "[Zettlr](/software/zettlr/) works directly on a folder of Markdown files, and so does Logseq OG, the file-based edition of Logseq. Logseq 2.0, SiYuan, Trilium, Joplin, and Anytype import Markdown into their own storage."
   - question: "Is there a self-hosted Obsidian alternative?"
     answer: "Yes. [Trilium Notes](/software/trilium/) and [SiYuan](/software/siyuan/) can both run as self-hosted servers you use from a browser, and [Joplin](/software/joplin/) can sync through your own Nextcloud or WebDAV server."
   - question: "Can I open my Obsidian notes in Logseq?"
-    answer: "Logseq works with a folder of Markdown files, so you can point it at a copy of your vault. It treats notes as outlines, so long-form notes may need some restructuring."
+    answer: "Yes. Logseq 2.0 imports a folder of Markdown files into its database, while Logseq OG can open a copy of your vault as files. Either way it treats notes as outlines, so long-form notes may need some restructuring."
 comparison:
   row_label: "Alternative"
   columns: ["License", "Model", "Notes stored as"]
   rows:
     - feature: "Logseq"
-      values: ["AGPL-3.0", "Outliner with backlinks", "Local Markdown or Org files"]
+      values: ["AGPL-3.0", "Outliner with backlinks", "Local database (Markdown files in Logseq OG)"]
     - feature: "Joplin"
       values: ["AGPL-3.0-or-later", "Notebooks and tags", "Markdown notes in Joplin's database, with flexible sync"]
     - feature: "SiYuan"
@@ -71,7 +71,7 @@ Obsidian already stores notes as local Markdown files, but the app itself is clo
 
 ## How to choose
 
-- **Closest to Obsidian's linked-notes workflow**: [Logseq](/software/logseq/) has backlinks, a graph, and local Markdown files.
+- **Closest to Obsidian's linked-notes workflow**: [Logseq](/software/logseq/) has backlinks, a graph, and daily journals.
 - **Keep your vault exactly as it is**: [Zettlr](/software/zettlr/) edits your Markdown folder directly and adds citation and export tools.
 - **Block references and databases**: [SiYuan](/software/siyuan/) goes further than Obsidian on block-level linking, at the cost of its own storage format.
 - **A big, structured knowledge base**: [Trilium Notes](/software/trilium/) is built for deep hierarchies and self-hosted sync.
@@ -79,4 +79,4 @@ Obsidian already stores notes as local Markdown files, but the app itself is clo
 
 ## What you give up
 
-Obsidian's large community plugin and theme ecosystem has no equal in any single open source app, and Canvas, Publish, and some plugin-based workflows will need substitutes. If keeping notes as portable Markdown files matters most, prefer Logseq or Zettlr.
+Obsidian's large community plugin and theme ecosystem has no equal in any single open source app, and Canvas, Publish, and some plugin-based workflows will need substitutes. If keeping notes as portable Markdown files matters most, prefer Zettlr or Logseq OG.
