@@ -19,6 +19,7 @@ alternative_to:
   - zbrush
   - cinema-4d
   - fusion-360
+  - sketchup
 description: "Blender is a free, open source 3D suite for modeling, rigging, animation, simulation, rendering, and video editing, maintained by the Blender Foundation."
 featured_image: blender.webp
 last_modified_at: 2026-09-17
