@@ -14,6 +14,7 @@ category: cad
 logo: /assets/images/software/openscad.svg
 alternative_to:
   - fusion-360
+  - solidworks
 description: "OpenSCAD is a free, open source 3D CAD modeler where you build solid models by writing code, popular for parametric 3D-printing designs."
 last_modified_at: 2026-12-14
 faq:

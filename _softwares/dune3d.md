@@ -15,6 +15,7 @@ category: cad
 logo: /assets/images/software/dune3d.svg
 alternative_to:
   - fusion-360
+  - solidworks
 description: "Dune 3D is a free, GPL-3.0 parametric 3D CAD application with constraint-based sketching, fillets and chamfers, and STEP import and export."
 last_modified_at: 2026-12-14
 faq:
