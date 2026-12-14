@@ -15,6 +15,8 @@ category: audio-editing
 logo: /assets/images/software/ardour.svg
 alternative_to:
   - adobe-audition
+  - fl-studio
+  - ableton-live
 description: "Ardour is an open source digital audio workstation for recording, editing, and mixing audio and MIDI, aimed at professional and semi-professional studio work."
 featured_image: ardour.webp
 last_modified_at: 2026-09-17

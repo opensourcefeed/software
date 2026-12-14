@@ -13,7 +13,9 @@ version_checked_at: 2026-11-27
 platforms: [Linux, Windows, macOS]
 category: audio-editing
 logo: /assets/images/software/lmms.svg
-alternative_to: []
+alternative_to:
+  - fl-studio
+  - ableton-live
 description: "LMMS is a free, open source digital audio workstation for beat-making, synthesis, and loop-based production, with built-in instruments and effects."
 last_modified_at: 2026-09-25
 ---
