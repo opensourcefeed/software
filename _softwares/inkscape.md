@@ -17,6 +17,7 @@ logo: /assets/images/software/inkscape.svg
 alternative_to:
   - illustrator
   - canva
+  - figma
 description: "Inkscape is a free, open source vector graphics editor built around SVG, with professional illustration and logo design tools, and an Illustrator alternative."
 featured_image: inkscape.webp
 last_modified_at: 2026-09-17
