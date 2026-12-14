@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Strawberry Music Player"
+seo_title: "Strawberry Music Player: Open Source Music Library App"
 slug: strawberry
 tagline: "Open source music player and library organizer, forked from Clementine"
 type: open-source

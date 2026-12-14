@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Okular"
+seo_title: "Okular: KDE's Open Source PDF and Document Viewer"
 slug: okular
 tagline: "KDE's universal document viewer"
 type: open-source

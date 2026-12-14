@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Mattermost"
+seo_title: "Mattermost: Open Source, Self-Hosted Team Chat"
 slug: mattermost
 tagline: "Self-hosted team messaging for developers and enterprises"
 type: open-source

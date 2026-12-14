@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Visual Studio Code"
+seo_title: "Is VS Code Open Source? Code - OSS, License and VSCodium"
 slug: vs-code
 tagline: "Proprietary code editor built by Microsoft on an open source core"
 type: proprietary

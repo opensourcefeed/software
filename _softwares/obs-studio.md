@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "OBS Studio"
+seo_title: "OBS Studio: Free, Open Source Screen Recording and Streaming"
 slug: obs-studio
 tagline: "Free and open source screen recording and live streaming software"
 type: open-source

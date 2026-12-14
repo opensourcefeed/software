@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Safari"
+seo_title: "Safari Alternatives: Open Source Browsers for Mac and iPhone"
 slug: safari
 proprietary_slug: safari
 alternatives:

@@ -27,7 +27,7 @@ alternatives:
     trade_offs: "macOS only."
 description: "Open source VLC alternatives: mpv runs everywhere, Celluloid, Haruna, and Clapper are native Linux players, and IINA is built for macOS."
 verdict: "VLC is already open source, so these alternatives are about a different feel: [mpv](/software/mpv/) is the closest cross-platform match, [Celluloid](/software/celluloid/), [Haruna](/software/haruna/), and [Clapper](/software/clapper/) are native Linux players, and [IINA](/software/iina/) is built for macOS."
-last_modified_at: 2026-11-04
+last_modified_at: 2026-12-14
 comparison:
   columns: ["Platforms", "Interface style", "Backend"]
   rows:
@@ -42,6 +42,8 @@ comparison:
     - feature: "IINA"
       values: ["macOS", "Native macOS UI", "mpv (libmpv)"]
 faq:
+  - question: "Haruna vs VLC: which is better?"
+    answer: "They suit different needs. [Haruna](/software/haruna/) is a KDE Plasma front end to mpv, with a clean Qt interface, playlist and YouTube playback through yt-dlp, and mpv's video quality. VLC uses its own playback engine and adds extras such as streaming, format conversion, and disc playback on Windows, macOS, and Linux. On a KDE desktop Haruna feels more native; for the widest feature set and platform support, VLC remains the safer choice."
   - question: "What is the best VLC alternative for Linux?"
     answer: "On GNOME desktops, [Celluloid](/software/celluloid/) or [Clapper](/software/clapper/); on KDE Plasma, [Haruna](/software/haruna/). If you want the same player on every operating system, use [mpv](/software/mpv/)."
   - question: "Is VLC open source?"

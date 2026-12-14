@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "AFFiNE"
+seo_title: "AFFiNE: Local-First Docs, Whiteboard, and Databases"
 slug: affine
 tagline: "Local-first workspace combining documents, whiteboards, and databases"
 type: open-source

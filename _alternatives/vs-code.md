@@ -1,7 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Visual Studio Code"
-seo_title: "Open Source Alternatives to Visual Studio Code"
+seo_title: "VS Code Alternatives: Open Source Editors and VSCodium"
 slug: vs-code
 proprietary_slug: vs-code
 alternatives:

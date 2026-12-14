@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Shotcut"
+seo_title: "Shotcut: Free, Open Source Cross-Platform Video Editor"
 slug: shotcut
 tagline: "Free, open source, cross-platform video editor"
 type: open-source

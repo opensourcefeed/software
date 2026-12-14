@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Adobe Acrobat"
+seo_title: "Is Adobe Acrobat Open Source? License and Alternatives"
 slug: adobe-acrobat
 tagline: "Proprietary PDF creation, editing, and signing suite"
 type: proprietary

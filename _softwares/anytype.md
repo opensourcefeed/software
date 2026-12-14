@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Anytype"
+seo_title: "Anytype: Local-First, Source-Available Notes Workspace"
 slug: anytype
 tagline: "Local-first, source-available workspace for notes and objects"
 type: source-available

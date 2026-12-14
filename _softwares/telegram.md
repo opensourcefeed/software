@@ -1,7 +1,7 @@
 ---
 layout: software
 title: "Telegram"
-seo_title: "Telegram: Open Source Apps, Closed-Source Server"
+seo_title: "Is Telegram Open Source? Apps vs Server, Explained"
 slug: telegram
 tagline: "Cloud-based messaging app with open source clients, closed server"
 type: proprietary

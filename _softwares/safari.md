@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Safari"
+seo_title: "Is Safari Open Source? Safari vs the WebKit Engine"
 slug: safari
 tagline: "Proprietary browser built into macOS and iOS"
 type: proprietary

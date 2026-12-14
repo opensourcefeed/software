@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Seafile"
+seo_title: "Seafile: Self-Hosted File Sync and Sharing Server"
 slug: seafile
 tagline: "High-performance file sync and share with library-based versioning"
 type: open-source

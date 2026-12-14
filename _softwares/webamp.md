@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Webamp"
+seo_title: "Webamp: Winamp 2 Recreated in Your Web Browser"
 slug: webamp
 tagline: "Open source reimplementation of Winamp 2 that runs in the web browser"
 type: open-source

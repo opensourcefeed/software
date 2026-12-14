@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Winamp"
+seo_title: "Winamp Alternatives: Open Source Music Players and Clones"
 slug: winamp
 proprietary_slug: winamp
 alternatives:

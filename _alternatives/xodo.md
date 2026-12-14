@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Xodo"
+seo_title: "Xodo Alternatives: Open Source PDF Readers and Annotators"
 slug: xodo
 proprietary_slug: xodo
 alternatives:

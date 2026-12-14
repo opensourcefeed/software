@@ -1,7 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Adobe Premiere Pro"
-seo_title: "Open Source Alternatives to Adobe Premiere Pro"
+seo_title: "Premiere Pro Alternatives: Free, Open Source Video Editors"
 slug: premiere-pro
 proprietary_slug: premiere-pro
 alternatives:

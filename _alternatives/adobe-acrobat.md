@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Adobe Acrobat"
+seo_title: "Adobe Acrobat Alternatives: Open Source PDF Tools"
 slug: adobe-acrobat
 proprietary_slug: adobe-acrobat
 alternatives:

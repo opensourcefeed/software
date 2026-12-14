@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Unity"
+seo_title: "Unity Alternatives: Open Source Game Engines"
 slug: unity
 proprietary_slug: unity
 alternatives:

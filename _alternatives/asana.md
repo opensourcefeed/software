@@ -1,6 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Asana"
+seo_title: "Asana Alternatives: Open Source, Self-Hosted Project Tools"
 slug: asana
 proprietary_slug: asana
 alternatives:

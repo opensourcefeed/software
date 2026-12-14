@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Zed"
+seo_title: "Zed Editor: Fast, Open Source Code Editor Written in Rust"
 slug: zed
 tagline: "Open source, GPU-accelerated code editor built in Rust"
 type: open-source

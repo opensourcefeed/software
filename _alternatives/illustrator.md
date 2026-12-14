@@ -1,7 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to Adobe Illustrator"
-seo_title: "Open Source Alternatives to Adobe Illustrator"
+seo_title: "Illustrator Alternatives: Free, Open Source Vector Editors"
 slug: illustrator
 proprietary_slug: illustrator
 alternatives:

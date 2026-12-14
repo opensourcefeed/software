@@ -1,6 +1,7 @@
 ---
 layout: software
 title: "Xournal++"
+seo_title: "Xournal++: Open Source Handwriting and PDF Note App"
 slug: xournal-plus-plus
 tagline: "Open source handwritten notes and PDF annotation app"
 type: open-source
