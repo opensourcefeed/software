@@ -18,6 +18,7 @@ logo: /assets/images/software/rocket-chat.svg
 alternative_to:
   - slack
   - microsoft-teams
+  - discord
 description: "Rocket.Chat is an open source, self-hosted team chat and customer service platform, with an MIT-licensed Community Edition and a paid Enterprise Edition."
 last_modified_at: 2026-11-27
 ---
