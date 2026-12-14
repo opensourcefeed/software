@@ -1,12 +1,22 @@
 ---
 layout: roundup
 title: "Best Open Source Code Editors"
+seo_title: "Best Open Source Code Editors: VSCodium, Neovim, Zed"
 slug: code-editors
 category: code-editor
 tagline: "Free code editors without proprietary telemetry or licensing"
 description: "The best open source code editors for Linux, Windows, and macOS, from a drop-in VS Code build to terminal editors and decades-old extensible environments."
 verdict: "[VSCodium](/software/vscodium/) is the best open source code editor for most people: it's VS Code without Microsoft's telemetry, so extensions and habits carry over. For different ways of working, try [Neovim](/software/neovim/) in the terminal or [Zed](/software/zed/) for speed and collaboration."
-last_modified_at: 2026-11-04
+last_modified_at: 2026-12-14
+faq:
+  - question: "What is the best open source code editor?"
+    answer: "[VSCodium](/software/vscodium/) for most developers: it is VS Code built from the open source code without Microsoft's telemetry, so extensions and habits carry over."
+  - question: "Is VS Code open source?"
+    answer: "Partly. The Code - OSS source is MIT-licensed, but the Microsoft-built Visual Studio Code is distributed under a proprietary license with telemetry. See the [Visual Studio Code page](/software/vs-code/) for details."
+  - question: "Can VSCodium use VS Code extensions?"
+    answer: "Yes, from the Open VSX registry, which hosts most popular extensions. A few Microsoft extensions are licensed only for Microsoft's builds and are not available."
+  - question: "Which open source editor is fastest?"
+    answer: "[Zed](/software/zed/) and [Neovim](/software/neovim/) are both known for speed: Zed uses a GPU-accelerated native interface, and Neovim runs in the terminal with very low overhead."
 picks:
   - slug: vscodium
     best_for: "Most people: VS Code without the telemetry"

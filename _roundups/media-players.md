@@ -1,12 +1,22 @@
 ---
 layout: roundup
 title: "Best Open Source Media Players"
+seo_title: "Best Open Source Media Players for Windows, Mac, and Linux"
 slug: media-players
 category: media-player
 tagline: "Local video and audio playback for every codec and platform"
 description: "The most popular open source media players for Linux, Windows, and macOS, from the universal VLC to lightweight, keyboard-driven players like mpv."
 verdict: "[VLC](/software/vlc/) is the best open source media player for most people: it plays almost any file on any operating system with no setup. Choose [mpv](/software/mpv/) for a minimal, scriptable player, or [IINA](/software/iina/) for a native Mac app."
-last_modified_at: 2026-11-04
+last_modified_at: 2026-12-14
+faq:
+  - question: "What is the best free media player?"
+    answer: "[VLC](/software/vlc/) for most people. It is free, open source, and plays almost any audio or video format on Windows, macOS, Linux, Android, and iOS without extra codecs."
+  - question: "What is the difference between VLC and mpv?"
+    answer: "VLC has a full graphical interface with menus for streaming, conversion, and settings. [mpv](/software/mpv/) is a minimal, keyboard-driven player configured with text files and scripts, and it powers front ends such as Celluloid, Haruna, and IINA."
+  - question: "Which open source media player is best on Mac?"
+    answer: "[IINA](/software/iina/), a native macOS player built on mpv, with support for Apple features such as Picture in Picture and the Touch Bar."
+  - question: "Which media player should I use on Linux?"
+    answer: "VLC or mpv work everywhere. For a player that matches your desktop, use [Celluloid](/software/celluloid/) or [Clapper](/software/clapper/) on GNOME and [Haruna](/software/haruna/) on KDE Plasma."
 picks:
   - slug: vlc
     best_for: "Most people: plays almost anything, on any OS"
