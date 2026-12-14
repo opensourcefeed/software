@@ -15,6 +15,7 @@ category: cad
 logo: /assets/images/software/solvespace.svg
 alternative_to:
   - fusion-360
+  - autocad
 description: "SolveSpace is a small, free, GPL-3.0 parametric 2D and 3D CAD tool with a constraint-based sketcher, STEP and STL export, and a browser version."
 last_modified_at: 2026-12-14
 faq:
