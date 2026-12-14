@@ -20,6 +20,7 @@ alternative_to:
   - onedrive
   - slack
   - google-meet
+  - zoom
 description: "Nextcloud is a self-hosted file sync, sharing, and collaboration platform, and an open source alternative to Dropbox, Google Drive, OneDrive, and Microsoft 365."
 featured_image: nextcloud.webp
 last_modified_at: 2026-09-17
