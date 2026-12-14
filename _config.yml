@@ -245,6 +245,7 @@ roundup_pages:
   code-editor: code-editors
   pdf-tools: pdf-readers
   ai-assistant: ai-assistants
+  cad: cad-software
 
 # SEO
 author: "Niyas C"
