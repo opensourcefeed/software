@@ -10,8 +10,8 @@ license_note: "Team Edition is MIT-licensed; Enterprise Edition uses a proprieta
 website: https://mattermost.com
 developer: "Mattermost, Inc."
 repository: https://github.com/mattermost/mattermost
-latest_version: "12.1.0"
-version_checked_at: 2026-11-27
+latest_version: "12.2.0"
+version_checked_at: 2026-12-14
 platforms: [Windows, macOS, Linux, Android, iOS]
 category: communication
 self_hostable: true
@@ -20,21 +20,21 @@ alternative_to:
   - slack
   - microsoft-teams
 description: "Mattermost is an open source, self-hosted team messaging platform for developers and enterprises, with an MIT-licensed core and a paid Enterprise Edition."
-last_modified_at: 2026-08-01
+last_modified_at: 2026-12-14
 ---
 
 ## Overview
 
 Mattermost began life inside SpinPunch, a San Francisco game studio founded in 2011, where the team built an internal messaging tool to replace the chat app they were using to run the business. Recognizing the tool had value beyond gaming, the company pivoted, open-sourced the project in 2015, and rebranded around it as Mattermost, Inc., led by co-founder and CEO Ian Tien. That pivot happened at the same time Slack was becoming the default team chat tool, and Mattermost positioned itself explicitly as the self-hosted alternative for organizations — governments, banks, and defense contractors among them — that could not or would not put internal communications on a third-party cloud.
 
-Mattermost's licensing is a precise split rather than a single license: **Team Edition** is fully free and MIT-licensed, giving anyone the right to run, modify, and redistribute the core chat server and clients. **Enterprise Edition** is built from the same codebase but adds features like SSO/SAML, compliance exports, and advanced permissions gated behind a paid commercial license that restricts reverse-engineering and tampering with its license-key mechanism; Mattermost also lets Enterprise Edition run in a free, unlicensed mode where it behaves identically to Team Edition. The platform is written in Go and React, deploys as a single binary against PostgreSQL, and has grown into a broader "DevOps collaboration" suite through two companion open source projects it maintains: Playbooks, for structured incident-response and workflow checklists, and Focalboard, a Trello/Asana-style kanban board that ships integrated into the Mattermost server.
+Mattermost's licensing is a precise split rather than a single license: **Team Edition** is fully free and MIT-licensed, giving anyone the right to run, modify, and redistribute the core chat server and clients. **Enterprise Edition** is built from the same codebase but adds features like SSO/SAML, compliance exports, and advanced permissions gated behind a paid commercial license that restricts reverse-engineering and tampering with its license-key mechanism; Mattermost also lets Enterprise Edition run in a free, unlicensed mode where it behaves identically to Team Edition. The platform is written in Go and React, deploys as a single binary against PostgreSQL, and extends chat with Playbooks, an open source plugin for structured incident-response and workflow checklists. Its earlier kanban companion, Boards (based on Focalboard), is no longer bundled: the plugin is in maintenance mode, has been removed from the in-product Marketplace, and must be installed manually, while standalone Focalboard is now community-supported.
 
 ## Key Features
 
 - **Self-hosted by default** — Deploys as a single Go binary with PostgreSQL, designed for on-premises or private-cloud installs rather than a hosted-first product
 - **Channels and teams** — Slack-style public/private channels, direct messages, and threaded replies
 - **Playbooks** — Built-in checklists and structured workflows for incident response and repeatable processes
-- **Focalboard** — Integrated kanban board for task and project tracking alongside chat
+- **Boards (legacy)** — Kanban board plugin, now in maintenance mode and installed manually rather than bundled
 - **Compliance and audit tools** — Message export, retention policies, and compliance reporting (Enterprise Edition)
 - **SSO and advanced auth** — SAML, OpenID Connect, and Active Directory/LDAP integration (Enterprise Edition)
 - **Extensive API and webhooks** — Slash commands, incoming/outgoing webhooks, and a plugin framework for custom integrations

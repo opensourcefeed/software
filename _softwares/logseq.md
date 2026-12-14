@@ -8,8 +8,8 @@ license: AGPL-3.0
 website: https://logseq.com
 developer: "Logseq"
 repository: https://github.com/logseq/logseq
-latest_version: "2.0.2"
-version_checked_at: 2026-11-27
+latest_version: "2.0.4"
+version_checked_at: 2026-12-14
 platforms: [Windows, macOS, Linux, Android, iOS]
 category: note-taking
 logo: /assets/images/software/logseq.svg
