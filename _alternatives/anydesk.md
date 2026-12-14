@@ -1,7 +1,7 @@
 ---
 layout: alternative-to
 title: "Open Source Alternatives to AnyDesk"
-seo_title: "AnyDesk Alternatives: 5 Free, Open Source Remote Desktop Apps"
+seo_title: "AnyDesk Alternatives: 5 Open Source Remote Desktop Apps"
 slug: anydesk
 proprietary_slug: anydesk
 alternatives:
